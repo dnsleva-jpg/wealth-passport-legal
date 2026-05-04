@@ -2,7 +2,7 @@
 
 **Last updated:** May 4, 2026
 
-Wealth Passport ("the App," "we," "us") is a private wealth management application operated by Macek Holdings LLC ("Macek Holdings," "the Company"). This Privacy Policy describes how we collect, use, store, and protect your information.
+Wealth Passport ("the App," "we," "us") is a private wealth management application operated by Six Eight Estates LLC ("Six Eight Estates," "the Company"). This Privacy Policy describes how we collect, use, store, and protect your information.
 
 ## 1. Information We Collect
 
@@ -42,7 +42,6 @@ We use the information we collect solely to:
 - Provide net worth tracking, spending analysis, and financial insights
 - Display your financial data within the App
 - Generate locked monthly snapshots at your request
-- Provide AI-powered financial guidance via the Concierge feature (when enabled)
 - Improve App functionality and fix bugs
 
 We do **not**:
@@ -84,7 +83,7 @@ You have the right to:
 - **Export**: download your data in standard formats (CSV, JSON)
 - **Restrict**: limit how we process your data
 
-To exercise any right, email **privacy@wealthpassport.app**.
+To exercise any right, email **dnsleva@yahoo.com**.
 
 EU/UK users have additional rights under the GDPR and UK GDPR, including the right to lodge a complaint with your local data protection authority.
 
@@ -98,36 +97,24 @@ Your data may be transferred to and processed in the United States. By using the
 
 Wealth Passport is not intended for users under 18. We do not knowingly collect data from minors. If we discover we have collected data from a minor, we delete it promptly.
 
-## 9. AI Concierge Feature
-
-When enabled, the Concierge feature uses Anthropic's Claude API to provide personalized financial guidance. Conversations and a subset of your financial context (net worth summary, account categories, recent transactions, durable preferences) are sent to Anthropic for processing on a per-request basis.
-
-Anthropic does **not** retain your data after processing requests, does not use it for model training, and operates under a Data Processing Agreement with Macek Holdings LLC.
-
-You may disable Concierge at any time in App settings. Disabling Concierge stops new data from being sent to Anthropic and deletes existing Concierge conversation history within 30 days.
-
-## 10. Cookies and Tracking
+## 9. Cookies and Tracking
 
 The App does not use cookies. We use Supabase Auth session tokens for authentication, stored securely on-device.
 
-## 11. Third-Party Links
+## 10. Third-Party Links
 
 Our App may link to third-party websites (e.g., your bank's site, Anthropic's documentation). We are not responsible for the privacy practices of those sites.
 
-## 12. Changes to This Policy
+## 11. Changes to This Policy
 
 We will notify you of material changes via email and an in-App notification at least 30 days before they take effect. Continued use of the App after changes take effect constitutes acceptance.
 
-## 13. Contact Us
+## 12. Contact Us
 
-**Macek Holdings LLC**
-115 Meridan Street
-Pittsburgh, PA 15211
+**Six Eight Estates LLC**
 United States
 
-**Privacy questions:** privacy@wealthpassport.app
-**General support:** support@wealthpassport.app
-**Legal:** legal@wealthpassport.app
+**All inquiries:** dnsleva@yahoo.com
 
 ---
 

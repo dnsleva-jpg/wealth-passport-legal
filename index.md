@@ -8,5 +8,4 @@ title: Wealth Passport — Legal
 
 ---
 
-For privacy questions: privacy@wealthpassport.app
-For general support: support@wealthpassport.app
+For all inquiries: dnsleva@yahoo.com
